@@ -1,0 +1,16 @@
+@'
+# окружение и кэш — в репозиторий не попадают
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# служебное
+Thumbs.db
+.DS_Store
+
+# черновики отчёта: в репе только PDF
+*.docx
+'@ | Out-File -Encoding utf8 F:\lp-lab1\.gitignore

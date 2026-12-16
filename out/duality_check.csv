@@ -1,0 +1,12 @@
+name,kind,violation,tol,unit,ok
+primal_demand,equality,2.842170943040401e-14,1e-07,шт,True
+primal_stock,inequality,-1.0658141036401503e-14,1e-07,шт,True
+primal_nonnegative,bound,-0.0,1e-07,шт,True
+primal_objective,objective,0.0,7.329411764705883e-06,мм,True
+dual_pattern_rows,inequality,8.526512829121202e-14,1e-07,мм,True
+dual_sign_z,bound,0.0,1e-07,мм,True
+dual_objective,objective,0.0,7.329411764705883e-06,мм,True
+strong_duality_gap,identity,0.0,7.329411764705883e-06,мм,True
+reduced_cost_eq_slack,identity,9.094947017729282e-13,1e-07,мм,True
+CS_pattern_x_slack,identity,2.6854335748580265e-12,1e-07,мм*шт,True
+CS_stock_z_slack,identity,1.5673736818237486e-13,1e-07,мм*шт,True

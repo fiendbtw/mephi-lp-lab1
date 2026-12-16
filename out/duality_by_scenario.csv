@@ -1,0 +1,7 @@
+scenario,primal_status,dual_status,primal_mm,dual_mm,gap_mm,ray_objective_mm,ray_rows_ok,ray_sign_ok,deficit_m
+S0_base,optimal,optimal,7329.411764705883,7329.411764705884,9.094947017729282e-13,,,,
+S1_deficit_binding,optimal,optimal,7358.823529411764,7358.823529411761,2.7284841053187847e-12,,,,
+S2_deficit_free,optimal,optimal,7345.454545454547,7345.454545454544,2.7284841053187847e-12,,,,
+S3_deficit_demand,optimal,optimal,8154.545454545468,8154.545454545445,2.2737367544323206e-11,,,,
+S4_stress_two_stocks,infeasible,unbounded,,,,47200.0,True,True,47.200000000000045
+S5_stress_demand_stock,infeasible,unbounded,,,,106950.0,True,True,106.95000000000005

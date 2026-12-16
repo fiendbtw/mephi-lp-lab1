@@ -1,0 +1,173 @@
+{
+  "metrics": {
+    "objective_recomputed": 7329.411764705883,
+    "objective_unit": "мм",
+    "pipes_total": 146.58823529411768,
+    "metal_used_m": 1654.529411764706,
+    "parts_length_m": 1647.2,
+    "waste_m": 7.329411764705883,
+    "waste_share_pct": 0.4429907206598642,
+    "kerf_loss_m": 3.0520588235294115,
+    "nonzero_vars": 7,
+    "max_demand_violation": 2.842170943040401e-14,
+    "max_stock_violation": -1.0658141036401503e-14,
+    "min_x": 0.0,
+    "tol": 1e-07,
+    "passed": true
+  },
+  "checks": [
+    {
+      "name": "x_finite",
+      "kind": "bound",
+      "violation": 0.0,
+      "tol": 1e-07,
+      "unit": "шт",
+      "ok": true,
+      "detail": "все значения x конечны"
+    },
+    {
+      "name": "x_nonnegative",
+      "kind": "bound",
+      "violation": -0.0,
+      "tol": 1e-07,
+      "unit": "шт",
+      "ok": true,
+      "detail": "min x = 0; требование x >= 0"
+    },
+    {
+      "name": "demand_0",
+      "kind": "equality",
+      "violation": 2.842170943040401e-14,
+      "tol": 1e-07,
+      "unit": "шт",
+      "ok": true,
+      "detail": "выпущено 184.000000000 из 184 шт (деталь 1.55 м)"
+    },
+    {
+      "name": "demand_1",
+      "kind": "equality",
+      "violation": 2.842170943040401e-14,
+      "tol": 1e-07,
+      "unit": "шт",
+      "ok": true,
+      "detail": "выпущено 189.000000000 из 189 шт (деталь 1.75 м)"
+    },
+    {
+      "name": "demand_2",
+      "kind": "equality",
+      "violation": 1.4210854715202004e-14,
+      "tol": 1e-07,
+      "unit": "шт",
+      "ok": true,
+      "detail": "выпущено 82.000000000 из 82 шт (деталь 2.15 м)"
+    },
+    {
+      "name": "demand_3",
+      "kind": "equality",
+      "violation": 0.0,
+      "tol": 1e-07,
+      "unit": "шт",
+      "ok": true,
+      "detail": "выпущено 101.000000000 из 101 шт (деталь 2.50 м)"
+    },
+    {
+      "name": "demand_4",
+      "kind": "equality",
+      "violation": 0.0,
+      "tol": 1e-07,
+      "unit": "шт",
+      "ok": true,
+      "detail": "выпущено 127.000000000 из 127 шт (деталь 2.85 м)"
+    },
+    {
+      "name": "demand_5",
+      "kind": "equality",
+      "violation": 0.0,
+      "tol": 1e-07,
+      "unit": "шт",
+      "ok": true,
+      "detail": "выпущено 74.000000000 из 74 шт (деталь 3.25 м)"
+    },
+    {
+      "name": "stock_0",
+      "kind": "inequality",
+      "violation": -10.0,
+      "tol": 1e-07,
+      "unit": "шт",
+      "ok": true,
+      "detail": "взято 0.000000000 из 10 шт (труба 6.0 м), остаток 10.000000000"
+    },
+    {
+      "name": "stock_1",
+      "kind": "inequality",
+      "violation": -10.0,
+      "tol": 1e-07,
+      "unit": "шт",
+      "ok": true,
+      "detail": "взято 0.000000000 из 10 шт (труба 8.0 м), остаток 10.000000000"
+    },
+    {
+      "name": "stock_2",
+      "kind": "inequality",
+      "violation": -7.823529411764689,
+      "tol": 1e-07,
+      "unit": "шт",
+      "ok": true,
+      "detail": "взято 28.176470588 из 36 шт (труба 9.0 м), остаток 7.823529412"
+    },
+    {
+      "name": "stock_3",
+      "kind": "inequality",
+      "violation": -1.0658141036401503e-14,
+      "tol": 1e-07,
+      "unit": "шт",
+      "ok": true,
+      "detail": "взято 10.000000000 из 10 шт (труба 10.0 м), остаток 0.000000000"
+    },
+    {
+      "name": "stock_4",
+      "kind": "inequality",
+      "violation": -2.588235294117638,
+      "tol": 1e-07,
+      "unit": "шт",
+      "ok": true,
+      "detail": "взято 108.411764706 из 111 шт (труба 12.0 м), остаток 2.588235294"
+    },
+    {
+      "name": "pattern_capacity",
+      "kind": "inequality",
+      "violation": -25.0,
+      "tol": 1e-07,
+      "unit": "мм",
+      "ok": true,
+      "detail": "sum (l_i+w)*a_i <= L+w для всех шаблонов (целая арифметика)"
+    },
+    {
+      "name": "pattern_integrality",
+      "kind": "bound",
+      "violation": 0.0,
+      "tol": 1e-07,
+      "unit": "шт",
+      "ok": true,
+      "detail": "число деталей в шаблоне целое"
+    },
+    {
+      "name": "objective_value",
+      "kind": "objective",
+      "violation": 0.0,
+      "tol": 0.0007329411764705882,
+      "unit": "мм",
+      "ok": true,
+      "detail": "солвер 7329.411764706, пересчёт 7329.411764706"
+    },
+    {
+      "name": "balance_identity",
+      "kind": "identity",
+      "violation": 1.3642420526593924e-10,
+      "tol": 0.1654529411764706,
+      "unit": "мм",
+      "ok": true,
+      "detail": "металл 1654.529412 м - детали 1647.200000 м = отход 7.329412 м"
+    }
+  ]
+}

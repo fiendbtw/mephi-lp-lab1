@@ -1,0 +1,7 @@
+scenario,option,pipes,parts_cancelled,cost_rub
+S4_stress_two_stocks,buy_only,6.160000000000014,0.0,11249.823200000026
+S4_stress_two_stocks,cancel_only,0.0,23.600000000000023,10355.88206000001
+S4_stress_two_stocks,breakeven_penalty_mult,,,0.9776898598630829
+S5_stress_demand_stock,buy_only,13.0,0.0,23741.51
+S5_stress_demand_stock,cancel_only,0.0,49.39999999999998,21864.517415
+S5_stress_demand_stock,breakeven_penalty_mult,,,0.9772618619673294

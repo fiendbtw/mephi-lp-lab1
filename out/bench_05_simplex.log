@@ -1,0 +1,195 @@
+LP has 12 rows; 692 cols; 2275 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 7e+00]
+  Cost    [5e+01, 1e+04]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+01, 2e+02]
+Presolving model
+12 rows, 692 cols, 2275 nonzeros 0s
+Considering dependency of 7 equations in 692 variables with 1590 nonzeros
+Dependent equations search removed 0 equations and 0 nonzeros
+12 rows, 692 cols, 2275 nonzeros 0s
+Presolve reductions: rows 12(-0); columns 692(-0); nonzeros 2275(-0) - Not reduced
+Presolve reductions: rows 12(-0); columns 692(-0); nonzeros 2275(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 7(1477) 0.0s
+         12     3.1033333333e+04 Pr: 0(0) 0.0s
+Model status        : Optimal
+Simplex   iterations: 12
+Objective value     :  3.1033333333e+04
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00
+LP has 12 rows; 692 cols; 2275 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 7e+00]
+  Cost    [5e+01, 1e+04]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+01, 2e+02]
+Presolving model
+12 rows, 692 cols, 2275 nonzeros 0s
+Considering dependency of 7 equations in 692 variables with 1590 nonzeros
+Dependent equations search removed 0 equations and 0 nonzeros
+12 rows, 692 cols, 2275 nonzeros 0s
+Presolve reductions: rows 12(-0); columns 692(-0); nonzeros 2275(-0) - Not reduced
+Presolve reductions: rows 12(-0); columns 692(-0); nonzeros 2275(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 7(1477) 0.0s
+         12     3.1033333333e+04 Pr: 0(0) 0.0s
+Model status        : Optimal
+Simplex   iterations: 12
+Objective value     :  3.1033333333e+04
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00
+LP has 12 rows; 692 cols; 2275 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 7e+00]
+  Cost    [5e+01, 1e+04]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+01, 2e+02]
+Presolving model
+12 rows, 692 cols, 2275 nonzeros 0s
+Considering dependency of 7 equations in 692 variables with 1590 nonzeros
+Dependent equations search removed 0 equations and 0 nonzeros
+12 rows, 692 cols, 2275 nonzeros 0s
+Presolve reductions: rows 12(-0); columns 692(-0); nonzeros 2275(-0) - Not reduced
+Presolve reductions: rows 12(-0); columns 692(-0); nonzeros 2275(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 7(1477) 0.0s
+         12     3.1033333333e+04 Pr: 0(0) 0.0s
+Model status        : Optimal
+Simplex   iterations: 12
+Objective value     :  3.1033333333e+04
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00
+LP has 12 rows; 692 cols; 2275 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 7e+00]
+  Cost    [5e+01, 1e+04]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+01, 2e+02]
+Solving LP without presolve or useful basis
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 7(1477) 0.0s
+         12     3.1033333333e+04 Pr: 0(0) 0.0s
+Model status        : Optimal
+Simplex   iterations: 12
+Objective value     :  3.1033333333e+04
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00
+LP has 12 rows; 692 cols; 2275 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 7e+00]
+  Cost    [5e+01, 1e+04]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+01, 2e+02]
+Solving LP without presolve or useful basis
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 7(1477) 0.0s
+         12     3.1033333333e+04 Pr: 0(0) 0.0s
+Model status        : Optimal
+Simplex   iterations: 12
+Objective value     :  3.1033333333e+04
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00
+LP has 12 rows; 692 cols; 2275 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 7e+00]
+  Cost    [5e+01, 1e+04]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+01, 2e+02]
+Solving LP without presolve or useful basis
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 7(1477) 0.0s
+         12     3.1033333333e+04 Pr: 0(0) 0.0s
+Model status        : Optimal
+Simplex   iterations: 12
+Objective value     :  3.1033333333e+04
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00
+LP has 12 rows; 692 cols; 2275 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 7e+00]
+  Cost    [5e+01, 1e+04]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+01, 2e+02]
+Presolving model
+12 rows, 692 cols, 2275 nonzeros 0s
+Considering dependency of 7 equations in 692 variables with 1590 nonzeros
+Dependent equations search removed 0 equations and 0 nonzeros
+12 rows, 692 cols, 2275 nonzeros 0s
+Presolve reductions: rows 12(-0); columns 692(-0); nonzeros 2275(-0) - Not reduced
+Presolve reductions: rows 12(-0); columns 692(-0); nonzeros 2275(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 7(1477) 0.0s
+         12     3.1033333333e+04 Pr: 0(0) 0.0s
+Model status        : Optimal
+Simplex   iterations: 12
+Objective value     :  3.1033333333e+04
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00
+LP has 12 rows; 692 cols; 2275 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 7e+00]
+  Cost    [5e+01, 1e+04]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+01, 2e+02]
+Presolving model
+12 rows, 692 cols, 2275 nonzeros 0s
+Considering dependency of 7 equations in 692 variables with 1590 nonzeros
+Dependent equations search removed 0 equations and 0 nonzeros
+12 rows, 692 cols, 2275 nonzeros 0s
+Presolve reductions: rows 12(-0); columns 692(-0); nonzeros 2275(-0) - Not reduced
+Presolve reductions: rows 12(-0); columns 692(-0); nonzeros 2275(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 7(1477) 0.0s
+         12     3.1033333333e+04 Pr: 0(0) 0.0s
+Model status        : Optimal
+Simplex   iterations: 12
+Objective value     :  3.1033333333e+04
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00
+LP has 12 rows; 692 cols; 2275 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 7e+00]
+  Cost    [5e+01, 1e+04]
+  Bound   [0e+00, 0e+00]
+  RHS     [1e+01, 2e+02]
+Presolving model
+12 rows, 692 cols, 2275 nonzeros 0s
+Considering dependency of 7 equations in 692 variables with 1590 nonzeros
+Dependent equations search removed 0 equations and 0 nonzeros
+12 rows, 692 cols, 2275 nonzeros 0s
+Presolve reductions: rows 12(-0); columns 692(-0); nonzeros 2275(-0) - Not reduced
+Presolve reductions: rows 12(-0); columns 692(-0); nonzeros 2275(-0) - Not reduced
+Problem not reduced by presolve: solving the LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 7(1477) 0.0s
+         12     3.1033333333e+04 Pr: 0(0) 0.0s
+Model status        : Optimal
+Simplex   iterations: 12
+Objective value     :  3.1033333333e+04
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.00

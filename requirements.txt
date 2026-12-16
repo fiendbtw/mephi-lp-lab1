@@ -1,0 +1,19 @@
+﻿# Python 3.10.9 (версия также зафиксирована в data/params.json)
+# Для highspy на Python 3.10 дополнительно нужен typing_extensions (в метаданных пакета не объявлен)
+contourpy==1.3.2
+cycler==0.12.1
+fonttools==4.65.0
+highspy==1.16.1
+kiwisolver==1.5.1
+matplotlib==3.10.9
+numpy==2.2.6
+packaging==26.4
+pandas==2.3.3
+pillow==12.3.0
+pyparsing==3.3.3
+python-dateutil==3.0.0
+pytz==2026.6
+scipy==1.15.3
+six==1.17.0
+typing_extensions==4.16.0
+tzdata==2026.6
